@@ -4,19 +4,19 @@
     "url": "https://runarent.com/",
     "icon": "https://icons.duckduckgo.com/ip3/runarent.com.ico",
     "slug": "catalog-runarent-com",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "97.96%",
-    "uptimeWeek": "99.71%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "99.98%",
-    "time": 924,
-    "timeDay": 957,
-    "timeWeek": 901,
-    "timeMonth": 1060,
-    "timeYear": 924,
+    "status": "up",
+    "uptime": "99.77%",
+    "uptimeDay": "79.24%",
+    "uptimeWeek": "97.03%",
+    "uptimeMonth": "99.32%",
+    "uptimeYear": "99.77%",
+    "time": 916,
+    "timeDay": 93,
+    "timeWeek": 785,
+    "timeMonth": 1027,
+    "timeYear": 916,
     "dailyMinutesDown": {
-      "2026-12-14": 29
+      "2026-12-14": 299
     }
   },
   {
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 217,
-    "timeDay": 90,
-    "timeWeek": 133,
-    "timeMonth": 149,
-    "timeYear": 217,
+    "time": 216,
+    "timeDay": 94,
+    "timeWeek": 128,
+    "timeMonth": 147,
+    "timeYear": 216,
     "dailyMinutesDown": {}
   },
   {
@@ -42,19 +42,19 @@
     "url": "https://www.api.runarent.com/v1/attire/attributes",
     "icon": "https://icons.duckduckgo.com/ip3/www.api.runarent.com.ico",
     "slug": "api-www-api-runarent-com",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "98.29%",
-    "uptimeWeek": "99.76%",
-    "uptimeMonth": "99.94%",
-    "uptimeYear": "99.98%",
+    "status": "up",
+    "uptime": "99.78%",
+    "uptimeDay": "79.58%",
+    "uptimeWeek": "97.08%",
+    "uptimeMonth": "99.33%",
+    "uptimeYear": "99.78%",
     "time": 895,
-    "timeDay": 942,
-    "timeWeek": 905,
-    "timeMonth": 1033,
+    "timeDay": 925,
+    "timeWeek": 908,
+    "timeMonth": 1029,
     "timeYear": 895,
     "dailyMinutesDown": {
-      "2026-12-14": 25
+      "2026-12-14": 294
     }
   },
   {
@@ -62,19 +62,19 @@
     "url": "https://api.runarent.com/v1/attire/attributes",
     "icon": "https://icons.duckduckgo.com/ip3/api.runarent.com.ico",
     "slug": "api-api-runarent-com",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "98.63%",
-    "uptimeWeek": "99.80%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "99.98%",
+    "status": "up",
+    "uptime": "99.78%",
+    "uptimeDay": "79.91%",
+    "uptimeWeek": "97.13%",
+    "uptimeMonth": "99.34%",
+    "uptimeYear": "99.78%",
     "time": 907,
-    "timeDay": 949,
-    "timeWeek": 945,
-    "timeMonth": 1081,
+    "timeDay": 930,
+    "timeWeek": 943,
+    "timeMonth": 1076,
     "timeYear": 907,
     "dailyMinutesDown": {
-      "2026-12-14": 20
+      "2026-12-14": 289
     }
   },
   {
@@ -88,11 +88,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 316,
-    "timeDay": 311,
-    "timeWeek": 231,
-    "timeMonth": 234,
-    "timeYear": 316,
+    "time": 314,
+    "timeDay": 83,
+    "timeWeek": 210,
+    "timeMonth": 229,
+    "timeYear": 314,
     "dailyMinutesDown": {}
   },
   {
@@ -101,18 +101,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.runarent.com.ico",
     "slug": "photos-storage",
     "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "98.97%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.97%",
-    "uptimeYear": "99.99%",
+    "uptime": "99.78%",
+    "uptimeDay": "80.22%",
+    "uptimeWeek": "97.17%",
+    "uptimeMonth": "99.35%",
+    "uptimeYear": "99.78%",
     "time": 728,
-    "timeDay": 721,
-    "timeWeek": 663,
+    "timeDay": 693,
+    "timeWeek": 667,
     "timeMonth": 706,
     "timeYear": 728,
     "dailyMinutesDown": {
-      "2026-12-14": 15
+      "2026-12-14": 285
     }
   },
   {
@@ -120,19 +120,19 @@
     "url": "https://runarent.com/sitemap.xml",
     "icon": "https://icons.duckduckgo.com/ip3/runarent.com.ico",
     "slug": "catalog-sitemap",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.99%",
-    "time": 1139,
-    "timeDay": 1171,
-    "timeWeek": 1108,
-    "timeMonth": 1174,
-    "timeYear": 1139,
+    "status": "up",
+    "uptime": "99.77%",
+    "uptimeDay": "80.57%",
+    "uptimeWeek": "97.22%",
+    "uptimeMonth": "99.36%",
+    "uptimeYear": "99.77%",
+    "time": 1127,
+    "timeDay": 93,
+    "timeWeek": 963,
+    "timeMonth": 1138,
+    "timeYear": 1127,
     "dailyMinutesDown": {
-      "2026-12-14": 10
+      "2026-12-14": 280
     }
   },
   {
@@ -140,19 +140,19 @@
     "url": "https://runarent.com/robots.txt",
     "icon": "https://icons.duckduckgo.com/ip3/runarent.com.ico",
     "slug": "catalog-robots-txt",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "100.00%",
-    "time": 691,
-    "timeDay": 689,
-    "timeWeek": 656,
-    "timeMonth": 707,
-    "timeYear": 691,
+    "status": "up",
+    "uptime": "99.78%",
+    "uptimeDay": "80.91%",
+    "uptimeWeek": "97.27%",
+    "uptimeMonth": "99.37%",
+    "uptimeYear": "99.78%",
+    "time": 683,
+    "timeDay": 60,
+    "timeWeek": 571,
+    "timeMonth": 685,
+    "timeYear": 683,
     "dailyMinutesDown": {
-      "2026-12-14": 5
+      "2026-12-14": 275
     }
   },
   {
@@ -160,19 +160,19 @@
     "url": "https://admin.runarent.com/",
     "icon": "https://icons.duckduckgo.com/ip3/admin.runarent.com.ico",
     "slug": "panda-admin",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.79%",
+    "uptimeDay": "81.25%",
+    "uptimeWeek": "97.32%",
+    "uptimeMonth": "99.38%",
+    "uptimeYear": "99.79%",
     "time": 723,
-    "timeDay": 709,
-    "timeWeek": 662,
-    "timeMonth": 724,
+    "timeDay": 671,
+    "timeWeek": 663,
+    "timeMonth": 722,
     "timeYear": 723,
     "dailyMinutesDown": {
-      "2026-12-14": 0
+      "2026-12-14": 270
     }
   }
 ]
