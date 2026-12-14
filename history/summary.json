@@ -101,18 +101,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.runarent.com.ico",
     "slug": "photos-storage",
     "status": "down",
-    "uptime": "99.78%",
-    "uptimeDay": "80.22%",
-    "uptimeWeek": "97.17%",
-    "uptimeMonth": "99.35%",
-    "uptimeYear": "99.78%",
+    "uptime": "99.74%",
+    "uptimeDay": "76.55%",
+    "uptimeWeek": "96.65%",
+    "uptimeMonth": "99.23%",
+    "uptimeYear": "99.74%",
     "time": 728,
     "timeDay": 693,
     "timeWeek": 667,
     "timeMonth": 706,
     "timeYear": 728,
     "dailyMinutesDown": {
-      "2026-12-14": 285
+      "2026-12-14": 338
     }
   },
   {
