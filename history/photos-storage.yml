@@ -1,7 +1,7 @@
 url: https://api.runarent.com/storage/v1/logo.webp
-status: down
-code: 404
-responseTime: 663
-lastUpdated: 2026-12-17T02:58:34.385Z
+status: up
+code: 200
+responseTime: 710
+lastUpdated: 2026-12-17T22:34:15.477Z
 startTime: 2026-09-14T09:22:49.463Z
 generator: Upptime <https://github.com/upptime/upptime>
