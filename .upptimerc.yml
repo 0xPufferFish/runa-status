@@ -49,12 +49,21 @@ sites:
   - name: Media (runa-1)
     slug: photos-storage  # its name until 2026-09-19; the slug keeps its history
     url: https://api.runarent.com/storage/v1/logo.webp
-  # The sitemap, which is the closest thing here to a check that sees past the shell. It is
-  # written at BUILD time by cat-vue scripts/gen-sitemap.mjs from a live GET /attire, and that
-  # script is deliberately allowed to fail soft — an unreachable API leaves a sitemap of four
-  # static routes and the deploy ships anyway, which is right for the deploy and worth knowing
-  # about afterwards. So a missing product URL here means the last build could not see the
-  # catalog. It does NOT prove the app boots in a browser; nothing synthetic here does.
+  # The drawn pages (since 2026-12-20): runa-gio draws every catalog page to HTML from aslan's
+  # snapshot, so the FIRST response of / holds product links — what Google, Bing and the AI
+  # assistants read. The app shell has none. Red here while "Catalog" is green means customers are
+  # fine (the shell still boots the app) but crawlers see an empty page: the renderer has been
+  # failing for 10 minutes and removed its pages, or a Caddy change stopped serving them.
+  # runa-ops CLAUDE.md "Catalog pages" says where to look. Like the sitemap check below, it does
+  # NOT prove the app boots in a browser.
+  - name: Catalog drawn pages
+    url: https://runarent.com/
+    __dangerous__body_down_if_text_missing: 'href="/detail/'
+  # The sitemap. Since 2026-12-20 the one served is the renderer's, written from the same snapshot
+  # as the drawn pages; while no pages are drawn it is the build's (cat-vue scripts/gen-sitemap.mjs,
+  # from a live GET /attire at build time, allowed to fail soft — an unreachable API leaves a
+  # sitemap of static routes and the deploy ships anyway). Either way, a missing product URL means
+  # nothing could see the catalog when the sitemap was written.
   - name: Catalog sitemap
     url: https://runarent.com/sitemap.xml
     __dangerous__body_down_if_text_missing: '<loc>https://runarent.com/detail/'
