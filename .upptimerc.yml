@@ -1,4 +1,5 @@
-# Runa Rent uptime monitor — checks every 5 minutes from GitHub Actions. A failed check opens a GitHub
+# Runa Rent uptime monitor. Its schedule asks for every 5 minutes, but GitHub Actions runs it 3 to 7 times a day, so it is a
+# history and not an alarm: what rings the owner's phone is runa-ops watch/. A failed check opens a GitHub
 # issue assigned to the owner (GitHub notifies by email / mobile push) and closes it on recovery.
 # Production only. Endpoint rationale: runa/docs/aslan-map.md (hosting) and runa/MIGRATION.md.
 owner: 0xPufferFish
@@ -110,7 +111,7 @@ status-website:
   hideNavTitle: true
   favicon: https://0xpufferfish.github.io/runa-status/favicon.ico
   introTitle: "Status layanan Runa Rent"
-  introMessage: Diperiksa otomatis setiap 5 menit.
+  introMessage: Diperiksa otomatis beberapa kali sehari.
   navbar:
     # Used verbatim — the template's `/` ignores baseUrl and pointed at 0xpufferfish.github.io itself.
     - title: Status
